@@ -1,0 +1,124 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:text="Кардиологическое отделение — Расписание врачей"
+            android:textSize="24sp"
+            android:textStyle="bold"
+            android:layout_marginBottom="16dp"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"/>
+
+        <!-- Карпова Евгения Иссаевна -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView android:text="Карпова Евгения Иссаевна"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="8dp"/>
+                <TextView android:text="Врач-кардиолог, 03_3 /Кардиологическое отделение/, без категории"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="ФГБОУ ВО 'Кубанский государственный медицинский университет' МЗ РФ г.Краснодар, Врач-лечебник, 102305 0660280, 2022; ФГБНУ 'Научно-исследоательский институт комплексных проблем сердечно-сосудистых заболеваний' г.Кемерово, Врач-кардиолог, 104224 172919, 2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="Лечебное дело, 21.07.2022; Кардиология, 04.10.2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Морозова Мария Сергеевна -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView android:text="Морозова Мария Сергеевна"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="8dp"/>
+                <TextView android:text="Врач-кардиолог, 03_3 /Кардиологическое отделение/, без категории"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="ФГБОУ ВО 'Красноярский государственный медицинский университет имени профессора В.Ф. Войно-Ясенецкого', Врач-кардиолог, 102431 029500, 2024; ФГБОУ ВО КрасГМУ им.проф.В.Ф. Войно-Ясенецкого, врач-лечебник, 102408 0016183, 2021"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="Функциональная диагностика, 576 часов, до 16.05.2025"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="Лечебное дело, 26.07.2021; Функциональная диагностика, 29.07.2025; Кардиология, 30.07.2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+        <!-- Силич Егор Александрович -->
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_margin="8dp"
+            xmlns:card_view="http://schemas.android.com/apk/res-auto"
+            card_view:cardCornerRadius="8dp"
+            card_view:cardElevation="4dp"
+            android:padding="16dp">
+
+            <LinearLayout
+                android:orientation="vertical"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content">
+
+                <TextView android:text="Силич Егор Александрович"
+                    android:textSize="18sp"
+                    android:textStyle="bold"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:paddingBottom="8dp"/>
+                <TextView android:text="Врач-кардиолог, 03_3 /Кардиологическое отделение/, без категории"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="ФГБОУ ВО 'Красноярский государственный медицинский университет имени профессора В.Ф. Войно-Ясенецкого', Врач-лечебник, 102431 0538608, 2022; ФГБ НУ 'Федеральный исследовательский центр 'Красноярский научный центр Сибирского отделения Российской академии наук'', Врач-кардиолог, 102418 250745, 2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+                <TextView android:text="Лечебное дело, 19.07.2022; Кардиология, 30.07.2024"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"/>
+            </LinearLayout>
+        </androidx.cardview.widget.CardView>
+
+    </LinearLayout>
+</ScrollView>
